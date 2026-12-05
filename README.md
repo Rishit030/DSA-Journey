@@ -19,6 +19,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [1464-maximum-product-of-two-elements-in-an-array](https://github.com/Rishit030/DSA-Journey/tree/master/1464-maximum-product-of-two-elements-in-an-array) |
 | [1480-running-sum-of-1d-array](https://github.com/Rishit030/DSA-Journey/tree/master/1480-running-sum-of-1d-array) |
 | [1652-defuse-the-bomb](https://github.com/Rishit030/DSA-Journey/tree/master/1652-defuse-the-bomb) |
+| [2011-final-value-of-variable-after-performing-operations](https://github.com/Rishit030/DSA-Journey/tree/master/2011-final-value-of-variable-after-performing-operations) |
 ## Binary Search
 |  |
 | ------- |
@@ -39,6 +40,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0258-add-digits](https://github.com/Rishit030/DSA-Journey/tree/master/0258-add-digits) |
+| [2011-final-value-of-variable-after-performing-operations](https://github.com/Rishit030/DSA-Journey/tree/master/2011-final-value-of-variable-after-performing-operations) |
 | [3813-vowel-consonant-score](https://github.com/Rishit030/DSA-Journey/tree/master/3813-vowel-consonant-score) |
 ## Number Theory
 |  |
@@ -85,6 +87,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0567-permutation-in-string](https://github.com/Rishit030/DSA-Journey/tree/master/0567-permutation-in-string) |
 | [1768-merge-strings-alternately](https://github.com/Rishit030/DSA-Journey/tree/master/1768-merge-strings-alternately) |
 | [1876-substrings-of-size-three-with-distinct-characters](https://github.com/Rishit030/DSA-Journey/tree/master/1876-substrings-of-size-three-with-distinct-characters) |
+| [2011-final-value-of-variable-after-performing-operations](https://github.com/Rishit030/DSA-Journey/tree/master/2011-final-value-of-variable-after-performing-operations) |
 | [3813-vowel-consonant-score](https://github.com/Rishit030/DSA-Journey/tree/master/3813-vowel-consonant-score) |
 ## Hash Table
 |  |
